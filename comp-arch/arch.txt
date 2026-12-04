@@ -1,0 +1,42 @@
+Instruction Set Architecture (ISA)
+- the instructions supported by a particular processor and their byte-level encodings
+
+- instruction execution
+- pipelining
+- hazards
+
+this is about x86-64
+
+16 general purpose registers of 64-bits
+---
+RAX - accumulator; used for arithmetic ops and func return values
+RBX - base register?; used general purpose data storage
+RCX - couter; loops and func args
+RDX - data register; mul, div, and func args
+RSI - source index; source ptr for mem/string operations
+RDI - destination index; destination ptr for mem/string operations
+RBP - base/frame pointer; used for referencing stack frames
+RSP - stack pointer; points to the current top of the stack
+R8 to R15 - additional general purpose registers for data, addr, and func args
+
+they're all conventions; can be used for other purposes(that's why they're called general purpose :p)
+
+- the 64-bit registers can be accessed at different widths
+RAX - 64
+EAX - 32
+AX - 16
+AH/AL - 8
+
+
+Flags register (RFLAGS)
+---
+CF - Carry Flag (carry or borrow in unsigned arithmetic)
+ZF - Zero Flag (set when an op produces zero)
+SF - Sign Flag (sign of the result)
+OF - Overflow Flag (signed arithmetic overflow)
+PF - Parity Flag (even parity in the lowest byte of the result)
+AF - Auxiliary Carry
+DF - Direction Flag
+IF - Interrupt Flag
+TF - Trap Flag (enables single step debugging)
+
